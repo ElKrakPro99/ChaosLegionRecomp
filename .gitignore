@@ -1,0 +1,60 @@
+# Build directories
+build/
+build_*/
+cmake-build-*/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Compiled
+*.o
+*.obj
+*.a
+*.so
+*.dll
+*.exe
+*.out
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Assets (provided by user from their own game copy)
+assets/
+extracted_tgas/
+model/
+TIM/
+BG/
+sound/
+MOVIE/
+ALG/
+
+# Logs
+*.log
+
+# Temporary files
+*.tmp
+*.bak
+*.orig
+
+# CMake
+CMakeCache.txt
+CMakeFiles/
+cmake_install.cmake
+Makefile
+
+# Debug
+*.pdb
+*.ilk
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+
+# Wine
+*.wine
